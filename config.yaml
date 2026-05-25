@@ -1,3 +1,3 @@
 credentials:
-uaername: "243754"
-password: ${{secrets.PASSWORD}}
+  username: "243754"
+  password: "Anya_2006"
